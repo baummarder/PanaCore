@@ -1,2 +1,2 @@
 # CFW for DMP-BDT310EG
-Bringing CFW to U
+This is a CFW for this specific device. It's in a very early state of development.
